@@ -1,0 +1,5 @@
+# Dépendances d'exécution du noyau : aucune (bibliothèque standard uniquement).
+# Interface graphique (facultative) :
+PySide6>=6.5
+# Développement / tests :
+pytest>=7.4

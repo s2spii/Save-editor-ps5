@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Tests / couverture
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Packaging
+*.AppImage
+packaging/appimage/*.AppDir/
+packaging/**/build/
+
+# Sauvegardes locales générées
+*.bak
+samples/*.sav
+
+# Éditeurs / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store

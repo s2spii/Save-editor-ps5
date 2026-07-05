@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Éditeur de sauvegardes PS5
+GenericName=PS5 Save Editor
+Comment=Importer, analyser, modifier et exporter des sauvegardes PS5 (DBZ Kakarot)
+Exec=ps5-save-editor-gui
+Icon=ps5-save-editor
+Terminal=false
+Categories=Utility;Game;
+Keywords=PS5;save;editor;GVAS;Kakarot;
